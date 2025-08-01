@@ -1,0 +1,3 @@
+google-generativeai
+ffmpeg-python
+Pillow
